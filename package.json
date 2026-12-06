@@ -23,7 +23,8 @@
     "format": "oxfmt src",
     "format:check": "oxfmt --check src",
     "test": "node --test --experimental-strip-types src/*.test.ts",
-    "test:ci": "npm run test"
+    "test:ci": "npm run test",
+    "prepare": "husky"
   },
   "devDependencies": {
     "@types/node": "^26.0.0",
