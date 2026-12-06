@@ -21,7 +21,7 @@ function hasRel(link: null | Record<string, string>): link is Link {
 
 function intoRels(acc: Result, link: Link) {
   function splitRel(rel: string) {
-    acc[rel] = { ...link, ...{ rel } };
+    acc[rel] = { ...link, rel };
   }
 
   link.rel.split(/\s+/).forEach(splitRel);

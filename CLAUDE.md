@@ -41,6 +41,6 @@ npm run build:publish
 
 - ESM（`"type": "module"`）
 - TypeScript strict mode
-- Prettier: シングルクォート、セミコロンあり、trailing comma
-- ESLint: `@sota1235/eslint-config` を使用
+- oxfmt: シングルクォート、セミコロンあり、trailing comma（`.oxfmtrc.json`）
+- oxlint: `.oxlintrc.json` で設定
 - pre-commitフック（husky + lint-staged）でフォーマット・リント自動実行

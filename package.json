@@ -17,23 +17,21 @@
   "scripts": {
     "build": "tsc",
     "build:publish": "tsc -p ./tsconfig.publish.json",
-    "fix": "npm run prettier && npm run eslint:fix",
-    "lint": "npm run eslint",
-    "eslint": "eslint 'src/**/*.ts'",
-    "eslint:fix": "npm run eslint --fix",
-    "prettier": "prettier --write 'src/**/*.ts'",
+    "fix": "npm run format && npm run lint:fix",
+    "lint": "oxlint src",
+    "lint:fix": "oxlint --fix src",
+    "format": "oxfmt src",
+    "format:check": "oxfmt --check src",
     "test": "node --test --experimental-strip-types src/*.test.ts",
     "test:ci": "npm run test"
   },
   "devDependencies": {
-    "@sota1235/eslint-config": "^5.0.5",
     "@types/node": "^26.0.0",
-    "eslint": "^10.0.3",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.0",
-    "prettier": "^3.0.3",
-    "typescript": "^6.0.0",
-    "typescript-eslint": "^8.58.0"
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "typescript": "^7.0.2"
   },
   "keywords": [
     "parse",
@@ -50,7 +48,8 @@
   "license": "MIT",
   "lint-staged": {
     "*.ts": [
-      "npm run fix"
+      "oxfmt --no-error-on-unmatched-pattern",
+      "oxlint --fix"
     ]
   }
 }
