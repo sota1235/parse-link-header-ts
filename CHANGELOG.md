@@ -1,5 +1,10 @@
 # Changelog
 
+## [v3.0.8](https://github.com/sota1235/parse-link-header-ts/compare/v3.0.7...v3.0.8) - 2026-12-12
+
+### Others
+- ESLint・Prettierをoxlint・oxfmtに移行し、TypeScriptを7に上げる by @sota1235 in https://github.com/sota1235/parse-link-header-ts/pull/352
+
 ## [v3.0.7](https://github.com/sota1235/parse-link-header-ts/compare/v3.0.6...v3.0.7) - 2026-10-05
 
 ### Others
